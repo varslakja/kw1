@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f8f8;
+}
+
+/* Header */
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #666;
+}
+
+/* Main Layout */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 300px 1fr 300px;
+  gap: 40px;
+}
+
+/* Sidebar Books */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.book-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-image {
+  width: 100%;
+  height: 200px;
+  /*background-color: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 14px;*/
+}
+
+.book-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.book-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.buy-button {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s;
+}
+
+.buy-button:hover {
+  background-color: #555;
+}
+
+/* Main Content */
+.main-content {
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  min-height: 600px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.page h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+}
+
+.page h2 {
+  font-size: 24px;
+  margin: 30px 0 15px 0;
+  color: #333;
+}
+
+.page p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.featured-content {
+  background-color: #f5f5f5;
+  padding: 30px;
+  border-radius: 8px;
+  margin: 30px 0;
+  text-align: center;
+}
+
+.featured-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Book Detail View */
+.book-detail {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.book-detail .book-image {
+  width: 300px;
+  height: 400px;
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  margin: 0 auto 30px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 16px;
+}
+
+.book-detail .book-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.book-detail .book-description {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.book-detail .buy-button {
+  font-size: 16px;
+  padding: 15px 30px;
+}
+
+.back-button {
+  background-color: #666;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s;
+  margin-bottom: 30px;
+}
+
+.back-button:hover {
+  background-color: #888;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .container {
+    grid-template-columns: 250px 1fr 250px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 20px;
+  }
+
+  .book-card {
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    gap: 15px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .sidebar {
+    flex-direction: column;
+  }
+
+  .book-detail .book-image {
+    width: 250px;
+    height: 350px;
+  }
+
+  .book-detail .book-title {
+    font-size: 24px;
+  }
+
+  .book-detail .book-description {
+    font-size: 16px;
+  }
+}

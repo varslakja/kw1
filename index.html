@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karl Weiss</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <nav>
+          <ul>
+            <li>
+              <a href="#" onclick="showPage('home')" class="nav-link active"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="#" onclick="showPage('bucher')" class="nav-link"
+                >Bücher</a
+              >
+            </li>
+            <li>
+              <a href="#" onclick="showPage('impressum')" class="nav-link"
+                >Impressum</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Left Sidebar -->
+      <div class="sidebar">
+        <div class="book-card" data-book-id="1">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 1">
+          <div class="book-title">Menschen waren anders</div>
+          <div class="book-description">
+            Eine inspirierende Reise durch die Philosophie des Lebens und
+            praktische Weisheit für den Alltag.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        <div class="book-card" data-book-id="2">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 2">
+          <div class="book-title">Moderne Stoiker</div>
+          <div class="book-description">
+            Wie antike Philosophie uns heute helfen kann, ein erfüllteres Leben
+            zu führen.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        <div class="book-card" data-book-id="3">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 3">
+          <div class="book-title">Gelassenheit lernen</div>
+          <div class="book-description">
+            Praktische Übungen und Techniken für mehr innere Ruhe und
+            Ausgeglichenheit.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        <div class="book-card" data-book-id="4">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 4">
+          <div class="book-title">Lebenskunst</div>
+          <div class="book-description">
+            Die Kunst, ein authentisches und sinnvolles Leben zu gestalten.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+          <h1>
+            Karl Weiss
+            <p style="font-weight: 400">Buchautor</p>
+          </h1>
+          <!--
+          <div class="featured-content">
+            <div class="featured-title">Neueste Veröffentlichung</div>
+            <p>
+              Entdecken Sie mein neuestes Werk über die praktische Anwendung
+              philosophischer Prinzipien im modernen Leben. Dieses Buch
+              verbindet zeitlose Weisheit mit aktuellen Erkenntnissen der
+              Psychologie.
+            </p>
+          </div>
+          -->
+
+          <p>
+            Karl Weiss ist es wichtig, etwas zu sagen. Ihm ist es wichtig, zu
+            sagen, was ist. Ihm ist es wichtig, zu sagen: „Es gibt viel, was
+            nicht gut ist und Menschen nicht sein lässt.“ Deshalb muss man etwas
+            sagen. Klar sagen, was ist. Karl Weiss ist jemand, der sagt, was
+            ist. Fundiert sagt, was ist. Er ist klar und deutlich unterwegs. Man
+            kann ihm vertrauen. Das, was geschrieben steht, ist wahr. Das sagen
+            viele. Nur: Er zeigt auch ganz klar, warum es wahr ist. Es ist immer
+            der Leser, der entscheidet, ob er glaubt, dass etwas wahr ist – für
+            ihn wahr ist –, oder ob er es nicht glaubt.</br></br>Karl Weiss ist jemand,
+            der aufzeigt, dass es ein System gibt, das nicht gut ist. Weltweit
+            da ist. Alles durchzieht. Institutionen und Menschen abhängig macht.
+            Karl Weiss zeigt auch auf, wie das geschieht. Er zeigt es in jedem
+            Detail. Auch was das für Menschen heißt. Sie sind Abhängige.
+            Nützlich. Eigentlich nichts für die, die das System beherrschen. Es
+            geht um Macht und Geld. Unendlich viel Geld.</br></br>Karl Weiss zeigt das
+            alles auf. Geld ist ihr Gott. Diesem Gott opfern sie alles. „Sie
+            opfern ihm alles“ heißt: „Sie sind bereit, alles dafür zu tun.“
+            „Alles“ heißt: „ALLES.“ Menschen sehen, was ALLES heißt. Tagtäglich
+            sehen sie es. Nichts kann sein, was unmenschlich ist. Die
+            Unmenschlichkeit, die Menschen seit Jahrhunderten weltweit leiden
+            lässt, kann enden. Sie ist gegen das Menschsein gerichtet. Ist
+            furchtbar.</br></br>Karl Weiss zeigt, wie furchtbar die Unmenschlichkeit ist,
+            die die ganze Welt überzieht. Er zeigt aber auch, wie sie enden
+            kann. Dass sie endet. Dass nichts sein kann, was Menschen nicht sein
+            lässt. Ihr Denken hat Menschen auf einen Weg geführt, der nicht gut
+            ist. Das kann enden. Enden, wenn Menschen bewusst sind. Sich bewusst
+            sind, dass sie nicht sind, was sie sind. Liebende, die da sind, um
+            eine Aufgabe zu erfüllen.</br></br>Karl Weiss zeigt all das so auf, dass
+            Menschen sehen und ändern können, was notwendig ist.
+          </p>
+        </div>
+
+<!-- Bücher Page -->
+<div id="bucher" class="page">
+  <div class="book-detail">
+      <h1 class="book-title">Der Weg zur Weisheit</h1>
+      <div class="book-image">Buchcover</div>
+      <p class="book-description">Eine inspirierende Reise durch die Philosophie des Lebens und praktische Weisheit für den Alltag. Dieses Buch führt Sie durch die wichtigsten philosophischen Konzepte und zeigt, wie Sie diese in Ihrem täglichen Leben anwenden können. Mit praktischen Übungen und tiefgreifenden Einsichten hilft es Ihnen dabei, ein bewussteres und erfüllteres Leben zu führen.</p>
+      <button class="buy-button">Buch kaufen</button>
+  </div>
+</div>
+
+        <!-- Impressum Page -->
+        <div id="impressum" class="page">
+          <h1>Impressum</h1>
+
+          <h2>Angaben gemäß § 5 TMG</h2>
+          <p>
+            Max Mustermann<br />
+            Musterstraße 123<br />
+            12345 Musterstadt<br />
+            Deutschland
+          </p>
+
+          <h2>Kontakt</h2>
+          <p>
+            Telefon: +49 (0) 123 456789<br />
+            E-Mail: info@beispiel.de
+          </p>
+
+          <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+          <p>
+            Max Mustermann<br />
+            Musterstraße 123<br />
+            12345 Musterstadt
+          </p>
+
+          <h2>Haftungsausschluss</h2>
+          <p>
+            Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für
+            die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können
+            wir jedoch keine Gewähr übernehmen.
+          </p>
+
+          <h2>Datenschutz</h2>
+          <p>
+            Die Nutzung unserer Webseite ist in der Regel ohne Angabe
+            personenbezogener Daten möglich. Soweit auf unseren Seiten
+            personenbezogene Daten erhoben werden, erfolgt dies stets auf
+            freiwilliger Basis.
+          </p>
+        </div>
+      </main>
+
+      <!-- Right Sidebar -->
+      <div class="sidebar">
+        <div class="book-card" data-book-id="5">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 5">
+          <div class="book-title">Achtsamkeit im Alltag</div>
+          <div class="book-description">
+            Praktische Methoden zur Entwicklung von Achtsamkeit und bewusster
+            Wahrnehmung.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        <div class="book-card" data-book-id="6">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 6">
+          <div class="book-title">Philosophie für Anfänger</div>
+          <div class="book-description">
+            Ein zugänglicher Einstieg in die wichtigsten philosophischen
+            Konzepte und Denkweisen.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        <div class="book-card" data-book-id="7">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 7">
+          <div class="book-title">Resilienz entwickeln</div>
+          <div class="book-description">
+            Wie Sie mentale Stärke aufbauen und Herausforderungen erfolgreich
+            meistern.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+
+        
+        <div style="display: none;" class="book-card" data-book-id="8">
+          <img class="book-image" src="img/AdobeStock_337082027.jpeg" alt="Bookcover 8">
+          <div class="book-title">Glück und Zufriedenheit</div>
+          <div class="book-description">
+            Wissenschaftlich fundierte Wege zu einem glücklicheren und
+            erfüllteren Leben.
+          </div>
+          <button class="buy-button">Buch kaufen</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2024-2025 Karl Weiss. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script>
+     /* 
+      function showPage(pageId) {
+        // Hide all pages
+        const pages = document.querySelectorAll(".page");
+        pages.forEach((page) => page.classList.remove("active"));
+
+        // Show selected page
+        document.getElementById(pageId).classList.add("active");
+
+        // Update navigation
+        const navLinks = document.querySelectorAll(".nav-link");
+        navLinks.forEach((link) => link.classList.remove("active"));
+        event.target.classList.add("active");
+      }
+
+      // Add click handlers to buy buttons
+      document.querySelectorAll(".buy-button").forEach((button) => {
+        button.addEventListener("click", function () {
+          alert("Weiterleitung zum Buchkauf...");
+        });
+      });
+      */
+      
+      function showPage(pageId) {
+    // Hide all pages
+    const pages = document.querySelectorAll('.page');
+    pages.forEach(page => page.classList.remove('active'));
+    
+    // Show selected page
+    document.getElementById(pageId).classList.add('active');
+    
+    // Update navigation - only if called from nav click
+    if (event && event.target && event.target.classList.contains('nav-link')) {
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => link.classList.remove('active'));
+        event.target.classList.add('active');
+    }
+}
+
+
+
+      // Book data object
+const bookData = {
+    1: {
+        title: "Der Weg zur Weisheit",
+        image: "Buchcover 1",
+        description: "Eine inspirierende Reise durch die Philosophie des Lebens und praktische Weisheit für den Alltag. Dieses Buch führt Sie durch die wichtigsten philosophischen Konzepte und zeigt, wie Sie diese in Ihrem täglichen Leben anwenden können."
+    },
+    2: {
+        title: "Moderne Stoiker",
+        image: "Buchcover 2", 
+        description: "Wie antike Philosophie uns heute helfen kann, ein erfüllteres Leben zu führen. Entdecken Sie die zeitlosen Prinzipien des Stoizismus und lernen Sie, wie Sie diese in der modernen Welt anwenden können."
+    },
+    3: {
+        title: "Gelassenheit lernen",
+        image: "Buchcover 3",
+        description: "Praktische Übungen und Techniken für mehr innere Ruhe und Ausgeglichenheit. Ein umfassender Leitfaden für alle, die lernen möchten, gelassener mit den Herausforderungen des Lebens umzugehen."
+    },
+    // Add data for books 4-8...
+};
+
+// Function to update book details in the middle content
+function showBookDetail(bookId) {
+    const book = bookData[bookId];
+    if (!book) return;
+    
+    // Switch to Bücher page
+    showPage('bucher');
+    
+    // Update the book detail content
+    const bookDetailTitle = document.querySelector('#bucher .book-detail .book-title');
+    const bookDetailImage = document.querySelector('#bucher .book-detail .book-image');
+    const bookDetailDescription = document.querySelector('#bucher .book-detail .book-description');
+    
+    bookDetailTitle.textContent = book.title;
+    bookDetailImage.textContent = book.image;
+    bookDetailDescription.textContent = book.description;
+}
+
+// Add click event listeners to all book cards
+document.querySelectorAll('.book-card').forEach(card => {
+    card.addEventListener('click', function(e) {
+        // Prevent the click if it's on the buy button
+        if (e.target.classList.contains('buy-button')) {
+            return;
+        }
+        
+        const bookId = this.getAttribute('data-book-id');
+        showBookDetail(bookId);
+    });
+});
+    </script>
+  </body>
+</html>
